@@ -165,6 +165,7 @@ print()
 st3 = "Hello World World"
 print(st1.count("World"))
 print()
+print("Ends")
 time.sleep(2)
 print('End of an application')
 
